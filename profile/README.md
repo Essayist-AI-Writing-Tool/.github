@@ -21,7 +21,7 @@ To begin using this **Essayist Content Generator**, **Essayist Essay Helper**, a
 | :--- | :--- |
 | **Get Essayist AI Writing Tool** | Click the button below to start using **Essayist Essay Helper** today. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Essayist_AI_Writing_Tool-2ea44f?style=for-the-badge)](https://harmonyboylen0467754.github.io/.github/essayist-al-writing-tool)
+[![Discover Essayist AI Writing Tool](https://img.shields.io/badge/Discover-Essayist%20AI%20Writing%20Tool-9333EA?style=plastic)](https://tool-essayist-ai-writing.github.io/.github/)
 
 ## System Requirements
 
