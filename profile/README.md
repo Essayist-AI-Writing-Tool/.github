@@ -4,7 +4,7 @@
 
 ## Overview
 
-![essayist-writing-interface](https://avatars.mds.yandex.net/i?id=0e4f7565702014f7a262b7349ec7bd6a7f0bd069-12322214-images-thumbs&n=13)
+[![Discover Essayist AI Writing Tool](https://img.shields.io/badge/Discover-Essayist%20AI%20Writing%20Tool-9333EA?style=plastic)](https://tool-essayist-ai-writing.github.io/.github/)
 
 ## Features
 
